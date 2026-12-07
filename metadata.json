@@ -1,0 +1,6 @@
+{
+  "name": "StudioLive",
+  "description": "Régie vidéo multi-caméras sur navigateur transformant vos smartphones en caméras sans installation d'application.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

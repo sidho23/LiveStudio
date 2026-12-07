@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": "usr_15a326b85fefa1ec",
+      "email": "realisateur@studiolive.fr",
+      "name": "Camille Laurent (Régie Démo)",
+      "passwordHash": "05b15c6c4e4546114739cb9a46c80467c8bca837e15971baf3cc5ebf6727db389335718121438b49c20b2ac488be7d9c548397ff059154ebf4e64b5a9b4d2d62",
+      "salt": "97d34488f25a8fdd59f96677ef0ba65e",
+      "createdAt": "2026-12-07T19:00:59.362Z",
+      "trialEndsAt": "2027-01-06T19:00:59.362Z",
+      "plan": "trial",
+      "exportsUsed": 0,
+      "maxTrialExports": 3
+    }
+  ],
+  "invoices": [],
+  "presetsByUser": {},
+  "projects": [],
+  "rtmpByUser": {
+    "usr_15a326b85fefa1ec": {
+      "youtube": {
+        "enabled": false,
+        "url": "rtmp://a.rtmp.youtube.com/live2",
+        "key": ""
+      },
+      "facebook": {
+        "enabled": false,
+        "url": "rtmps://live-api-s.facebook.com:443/rtmp/",
+        "key": ""
+      },
+      "tiktok": {
+        "enabled": false,
+        "url": "",
+        "key": ""
+      }
+    }
+  }
+}
